@@ -28,3 +28,7 @@ flow.txt
 dealify_codes.csv
 .vercel
 .env*.local
+
+# secrets (added 2026-12-08)
+.env
+**/.env
